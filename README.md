@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sameerchoudhary1166/leetcode/tree/master/0014-longest-common-prefix) |
 | [0088-merge-sorted-array](https://github.com/sameerchoudhary1166/leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/sameerchoudhary1166/leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/sameerchoudhary1166/leetcode/tree/master/0217-contains-duplicate) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sameerchoudhary1166/leetcode/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/sameerchoudhary1166/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sameerchoudhary1166/leetcode/tree/master/0344-reverse-string) |
 ## Hash Table
@@ -42,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sameerchoudhary1166/leetcode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/sameerchoudhary1166/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sameerchoudhary1166/leetcode/tree/master/0242-valid-anagram) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/sameerchoudhary1166/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
